@@ -1,4 +1,4 @@
-Hi I’m Vamsi Krishna 👋
+# Hi I’m Vamsi Krishna 👋
 
 Robotics & AI Undergrad | Aspiring AI Safety Researcher
 
