@@ -6,7 +6,7 @@ I’m an undergrad student pursuing B.Tech in Mechanical Engineering – Robotic
 
 I am interested in exploring the intersection of robotics, intelligent systems, ML and AI safety.
 
-🔬Areas of Interest:
+# 🔬Areas of Interest:
 
 - Artificial Intelligence and Machine Learning
 
@@ -18,7 +18,7 @@ I am interested in exploring the intersection of robotics, intelligent systems, 
 
 - Intelligent Systems
 
-🛠️Technical Background
+# 🛠️Technical Background
 
 - Programming: C,C++
 
@@ -30,13 +30,15 @@ I am interested in exploring the intersection of robotics, intelligent systems, 
 
 - CAD and Hardware integration
 
-🚀Projects
+# 🚀Projects
 
-- Automatic Solar Tracking Robot – An arduino based project on solar tracking and robot mobility.
+### NeuroTrack – Amnesia Patient Monitoring System
+A team-developed embedded systems prototype using GNSS, LoRa communication, geofencing, and a caregiver monitoring dashboard.
 
-- Neurotrack – A team effort in developing a patient monitoring system using GNSS, LoRa comm and Geofencing.
+### Automatic Solar Tracking Robot
+A team-developed Arduino-based robotic system designed to track sunlight using light detection and servo motor control.
 
-📚What I’m currently learning:
+# 📚What I’m currently learning:
 
 - The basics of Machine Learning
 
@@ -44,7 +46,7 @@ I am interested in exploring the intersection of robotics, intelligent systems, 
 
 - Research Methodologies
 
-🎯Long Term Goals:
+# 🎯Long Term Goals:
 
 To build up the necessary tech and research skills needed to work towards the goal of safe and responsible AI.
 
